@@ -1,0 +1,1056 @@
+[ {
+  "info1": [
+    "action",
+    "adventure",
+    "racing",
+    "puzzle",
+    "sports",
+    "girl",
+    "kids"
+  ],
+  "info2": [
+    "puzzle",
+    "sports",
+    "action",
+    "adventure",
+    "racing",
+    "girl",
+    "kids"
+  ],
+  "info3": [
+    "adventure",
+    "action",
+    "racing",
+    "puzzle",
+    "sports",
+    "girl",
+    "kids"
+  ],
+  "info4": [
+    "racing",
+    "action",
+    "adventure",
+    "puzzle",
+    "sports",
+    "girl",
+    "kids"
+  ],
+  "info5": [
+    "girl",
+    "kids",
+    "action",
+    "adventure",
+    "racing",
+    "puzzle",
+    "sports"
+  ],
+  "info6": [
+    "kids",
+    "girl",
+    "action",
+    "adventure",
+    "racing",
+    "puzzle",
+    "sports"
+  ],
+  "info7": [
+    "girl",
+    "kids",
+    "action",
+    "adventure",
+    "racing",
+    "puzzle",
+    "sports"
+  ],
+  "info8": [
+    "adventure",
+    "girl",
+    "kids",
+    "action",
+    "racing",
+    "puzzle",
+    "sports"
+  ],
+  "info9": [
+    "sports",
+    "girl",
+    "kids",
+    "action",
+    "adventure",
+    "racing",
+    "puzzle"
+  ]
+},
+  {
+    "id": 28,
+    "name": "Dead Again",
+    "image": "./icons/28.jpg",
+    "description": "Fight against hordes of zombies and survive as long as you can in this post-apocalyptic action game.",
+    "rating": 4.9,
+    "downloads": "15.4K",
+    "category": "action"
+  },
+  {
+    "id": 29,
+    "name": "Fruit Ninja",
+    "image": "./icons/29.jpg",
+    "description": "Slice flying fruit with precision in this fast-paced action game. Become a master ninja!",
+    "rating": 4.5,
+    "downloads": "9.7K",
+    "category": "action"
+  },
+  {
+    "id": 30,
+    "name": "Hanger",
+    "image": "./icons/30.jpg",
+    "description": "Swing from platform to platform using ropes in this physics-based platformer. Avoid obstacles and reach the end.",
+    "rating": 5.0,
+    "downloads": "7.2K",
+    "category": "action"
+  },
+  {
+    "id": 36,
+    "name": "Roper",
+    "image": "./icons/36.jpg",
+    "description": "Use your grappling hook to swing through levels, avoiding obstacles and reaching the goal in this platformer.",
+    "rating": 4.9,
+    "downloads": "4.8K",
+    "category": "action"
+  },
+  {
+    "id": 40,
+    "name": "Highway Rider Extreme",
+    "image": "./icons/40.jpg",
+    "description": "Speed down the highway, weave through traffic, and avoid crashes in this high-speed motorcycle game.",
+    "rating": 4.2,
+    "downloads": "16.1K",
+    "category": "action"
+  },
+  {
+    "id": 41,
+    "name": "Moto X3M 2",
+    "image": "./icons/41.jpg",
+    "description": "Perform stunts and race through extreme tracks in this exciting motocross game.",
+    "rating": 4.7,
+    "downloads": "7.4K",
+    "category": "action"
+  },
+  {
+    "id": 42,
+    "name": "Moto X3M 4 Winter",
+    "image": "./icons/42.jpg",
+    "description": "Race through snowy tracks, perform stunts, and overcome winter-themed obstacles in this motocross game.",
+    "rating": 4.5,
+    "downloads": "13.3K",
+    "category": "action"
+  },
+  {
+    "id": 44,
+    "name": "Motor X3M 6 Spooky Land",
+    "image": "./icons/44.jpg",
+    "description": "Race through spooky-themed tracks with scary obstacles and perform stunts in this motocross game.",
+    "rating": 4.9,
+    "downloads": "15.8K",
+    "category": "action"
+  },
+  {
+    "id": 47,
+    "name": "Neon Racer",
+    "image": "./icons/47.jpg",
+    "description": "Speed through neon-lit tracks, avoiding obstacles and collecting power-ups in this fast-paced racing game.",
+    "rating": 4.7,
+    "downloads": "2.4K",
+    "category": "action"
+  },
+  {
+    "id": 50,
+    "name": "Friday Night Funkin'",
+    "image": "./icons/50.jpg",
+    "description": "Dance to the beat and hit the right notes to win rap battles in this rhythm-based game.",
+    "rating": 4.5,
+    "downloads": "7.6K",
+    "category": "action"
+  },
+  {
+    "id": 64,
+    "name": "Fishing Frenzy",
+    "image": "./icons/64.jpg",
+    "description": "Catch as many fish as possible while avoiding dangerous obstacles in this fast-paced fishing game.",
+    "rating": 4.2,
+    "downloads": "13.8K",
+    "category": "action"
+  },
+  {
+    "id": 80,
+    "name": "Apple Shooter",
+    "image": "./icons/80.jpg",
+    "description": "Test your aim by shooting apples off your friend’s head in this archery game.",
+    "rating": 4.8,
+    "downloads": "2.4K",
+    "category": "action"
+  },
+  {
+    "id": 81,
+    "name": "Awesome Tanks 2",
+    "image": "./icons/81.jpg",
+    "description": "Battle enemy tanks and upgrade your vehicle in this action-packed tank game.",
+    "rating": 4.7,
+    "downloads": "9.3K",
+    "category": "action"
+  },
+  {
+    "id": 82,
+    "name": "Ballistic",
+    "image": "./icons/82.jpg",
+    "description": "Engage in explosive battles with physics-based gameplay and powerful weapons.",
+    "rating": 4.3,
+    "downloads": "11.9K",
+    "category": "action"
+  },
+  {
+    "id": 85,
+    "name": "Raft Wars 2",
+    "image": "./icons/85.jpg",
+    "description": "Defend your treasure from enemies using water-based combat in this fun sequel.",
+    "rating": 4.2,
+    "downloads": "16.1K",
+    "category": "action"
+  },
+  {
+    "id": 109,
+    "name": "Vex 4",
+    "image": "./icons/109.jpg",
+    "description": "Continue the adventure with new levels and challenges in this popular series.",
+    "rating": 4.8,
+    "downloads": "11.5K",
+    "category": "adventure"
+  },
+  {
+    "id": 110,
+    "name": "Vex 5",
+    "image": "./icons/110.jpg",
+    "description": "Experience new gameplay mechanics and challenges in this exciting platformer.",
+    "rating": 4.2,
+    "downloads": "10.2K",
+    "category": "adventure"
+  },
+  {
+    "id": 111,
+    "name": "Vex 6",
+    "image": "./icons/111.jpg",
+    "description": "Master new skills and navigate through complex levels in this action-packed game.",
+    "rating": 4.8,
+    "downloads": "14.5K",
+    "category": "adventure"
+  },
+  {
+    "id": 112,
+    "name": "Vex 7",
+    "image": "./icons/112.jpg",
+    "description": "Face new challenges and obstacles in this latest installment of the Vex series.",
+    "rating": 4.6,
+    "downloads": "5.1K",
+    "category": "adventure"
+  },
+  {
+    "id": 168,
+    "name": "Geometry Dash",
+    "image": "./icons/168.jpg",
+    "description": "Jump and fly your way through dangerous traps in this rhythmic platforming adventure.",
+    "rating": 4.6,
+    "downloads": "9.8K",
+    "category": "adventure"
+  },
+  {
+    "id": 126,
+    "name": "Checkers Legend",
+    "image": "./icons/126.jpg",
+    "description": "Play classic checkers against friends or AI in this strategic board game.",
+    "rating": 4.8,
+    "downloads": "14.8K",
+    "category": "puzzle"
+  },
+  {
+    "id": 129,
+    "name": "Icy Purple Head 2",
+    "image": "./icons/129.jpg",
+    "description": "Help the icy head navigate through levels filled with obstacles.",
+    "rating": 5.0,
+    "downloads": "3.8K",
+    "category": "puzzle"
+  },
+  {
+    "id": 130,
+    "name": "Icy Purple Head 3",
+    "image": "./icons/130.jpg",
+    "description": "Continue the adventure with new levels and challenges in this fun platformer.",
+    "rating": 4.7,
+    "downloads": "4.0K",
+    "category": "puzzle"
+  },
+  {
+    "id": 131,
+    "name": "Pudding Monsters",
+    "image": "./icons/131.jpg",
+    "description": "Combine pudding monsters to solve puzzles and save them from danger.",
+    "rating": 4.5,
+    "downloads": "14.3K",
+    "category": "puzzle"
+  },
+  {
+    "id": 141,
+    "name": "Wood Block Puzzle",
+    "image": "./icons/141.jpg",
+    "description": "Fit wooden blocks together to clear rows and score points in this relaxing game.",
+    "rating": 4.7,
+    "downloads": "14.8K",
+    "category": "puzzle"
+  },
+  {
+    "id": 142,
+    "name": "Wordle Unlimited",
+    "image": "./icons/142.jpg",
+    "description": "Guess the hidden word within six attempts in this addictive word puzzle.",
+    "rating": 4.2,
+    "downloads": "7.1K",
+    "category": "puzzle"
+  },
+  {
+    "id": 143,
+    "name": "World's Hardest Game",
+    "image": "./icons/143.jpg",
+    "description": "Navigate through challenging levels while avoiding obstacles in this difficult game.",
+    "rating": 4.6,
+    "downloads": "10.7K",
+    "category": "puzzle"
+  },
+  {
+    "id": 144,
+    "name": "Bottle Flip",
+    "image": "./icons/144.jpg",
+    "description": "Flip bottles and try to land them upright in this fun and addictive challenge.",
+    "rating": 4.1,
+    "downloads": "9.2K",
+    "category": "puzzle"
+  },
+  {
+    "id": 145,
+    "name": "Hop Pop It",
+    "image": "./icons/145.jpg",
+    "description": "Pop bubbles and complete challenges in this colorful and fun bubble shooter.",
+    "rating": 4.1,
+    "downloads": "4.6K",
+    "category": "puzzle"
+  },
+  {
+    "id": 146,
+    "name": "Minecraft Case Simulator",
+    "image": "./icons/146.jpg",
+    "description": "Open cases and collect items in this fun Minecraft-themed simulator.",
+    "rating": 5.0,
+    "downloads": "13.8K",
+    "category": "puzzle"
+  },
+  {
+    "id": 147,
+    "name": "Dinosaurs Merge Master",
+    "image": "./icons/147.jpg",
+    "description": "Merge dinosaurs to create new species and complete challenges in this fun game.",
+    "rating": 4.6,
+    "downloads": "14.9K",
+    "category": "puzzle"
+  },
+  {
+    "id": 191,
+    "name": "Ball Sort Puzzle",
+    "image": "./icons/191.jpg",
+    "description": "Arrange balls of different colors into matching tubes. Use logic and planning to move balls around and complete each sorting level.",
+    "rating": 4.9,
+    "downloads": "9.2K",
+    "category": "puzzle"
+  },
+  {
+    "id": 192,
+    "name": "Hexagon Block Sort",
+    "image": "./icons/192.jpg",
+    "description": "Sort hexagonal blocks based on specific criteria, like color or shape. Fit the blocks into the correct positions on a hexagonal grid.",
+    "rating": 4.8,
+    "downloads": "10.5K",
+    "category": "puzzle"
+  },
+  {
+    "id": 193,
+    "name": "Market Sort",
+    "image": "./icons/193.jpg",
+    "description": "Sort items in a market setting. Maybe organize products on shelves or group them by category to keep the market in order.",
+    "rating": 4.9,
+    "downloads": "1.6K",
+    "category": "puzzle"
+  },
+  {
+    "id": 194,
+    "name": "Rope Color Sort 3d",
+    "image": "./icons/194.jpg",
+    "description": "Sort ropes of different colors in a 3D environment. Twist and turn the ropes to match them up and complete the sorting tasks.",
+    "rating": 4.9,
+    "downloads": "13.6K",
+    "category": "puzzle"
+  },
+  {
+    "id": 63,
+    "name": "Fishing And Lines",
+    "image": "./icons/63.jpg",
+    "description": "Catch fish and solve line-based puzzles in this unique fishing game.",
+    "rating": 4.4,
+    "downloads": "1.5K",
+    "category": "sports"
+  },
+  {
+    "id": 65,
+    "name": "Football Brawl",
+    "image": "./icons/65.jpg",
+    "description": "Play chaotic football matches with brawls and power-ups in this arcade-style game.",
+    "rating": 4.4,
+    "downloads": "1.3K",
+    "category": "sports"
+  },
+  {
+    "id": 66,
+    "name": "Football Legends",
+    "image": "./icons/66.jpg",
+    "description": "Control famous football players and score goals to win matches in this action-packed football game.",
+    "rating": 4.8,
+    "downloads": "3.5K",
+    "category": "sports"
+  },
+  {
+    "id": 67,
+    "name": "Football Masters",
+    "image": "./icons/67.jpg",
+    "description": "Play football as top players, score goals, and use power-ups to win matches.",
+    "rating": 4.3,
+    "downloads": "9.5K",
+    "category": "sports"
+  },
+  {
+    "id": 68,
+    "name": "Football Strike",
+    "image": "./icons/68.jpg",
+    "description": "Score goals in this free-kick football game, aiming for the perfect shot to beat the goalkeeper.",
+    "rating": 4.7,
+    "downloads": "12.0K",
+    "category": "sports"
+  },
+  {
+    "id": 69,
+    "name": "Happy Fishing",
+    "image": "./icons/69.jpg",
+    "description": "Catch fish and complete challenges in this relaxing fishing adventure.",
+    "rating": 4.4,
+    "downloads": "8.3K",
+    "category": "sports"
+  },
+  {
+    "id": 70,
+    "name": "Penalty Kick Online",
+    "image": "./icons/70.jpg",
+    "description": "Compete in penalty shootouts against players worldwide in this soccer game.",
+    "rating": 4.8,
+    "downloads": "4.9K",
+    "category": "sports"
+  },
+  {
+    "id": 71,
+    "name": "Retro Bowl",
+    "image": "./icons/71.jpg",
+    "description": "Lead your team to victory in this nostalgic American football game.",
+    "rating": 4.6,
+    "downloads": "11.6K",
+    "category": "sports"
+  },
+  {
+    "id": 72,
+    "name": "Tap Tap Shots",
+    "image": "./icons/72.jpg",
+    "description": "Score points by tapping to shoot in this fast-paced basketball game.",
+    "rating": 5.0,
+    "downloads": "10.7K",
+    "category": "sports"
+  },
+  {
+    "id": 166,
+    "name": "G Switch 3",
+    "image": "./icons/166.jpg",
+    "description": "Experience new challenges and mechanics in this exciting gravity-flipping game.",
+    "rating": 4.9,
+    "downloads": "10.0K",
+    "category": "sports"
+  },
+  {
+    "id": 261,
+    "name": "Music_Line_3D",
+    "image": "./icons/261.jpg",
+    "description": "Interact with music in a 3D line - based game. Follow the music rhythm by tapping or swiping on 3D lines.",
+    "rating": 4.1,
+    "downloads": "10.1K",
+    "category": "sports"
+  },
+  {
+    "id": 266,
+    "name": "Piano_Music_Tiles",
+    "image": "./icons/266.jpg",
+    "description": "Tap piano - music - themed tiles. Follow the rhythm to play songs by tapping the correct tiles.",
+    "rating": 4.7,
+    "downloads": "7.2K",
+    "category": "sports"
+  },
+  {
+    "id": 312,
+    "name": "Basketball_Crazy",
+    "image": "./icons/312.jpg",
+    "description": "Get crazy about basketball! Shoot hoops, perform dunks, and compete in exciting basketball games with wild and unpredictable gameplay.",
+    "rating": 4.2,
+    "downloads": "13.2K",
+    "category": "sports"
+  },
+  {
+    "id": 313,
+    "name": "Basketball_REAL",
+    "image": "./icons/313.jpg",
+    "description": "Experience real - life basketball. Control players, make strategic moves, and play intense matches in this realistic basketball simulation game.",
+    "rating": 4.2,
+    "downloads": "12.2K",
+    "category": "sports"
+  },
+  {
+    "id": 314,
+    "name": "basketball-legends-2020",
+    "image": "./icons/314.jpg",
+    "description": "Play with basketball legends from 2020. Team up with iconic players, showcase your skills, and compete in high - profile basketball tournaments.",
+    "rating": 4.3,
+    "downloads": "5.6K",
+    "category": "sports"
+  },
+  {
+    "id": 157,
+    "name": "Wheely 3",
+    "image": "./icons/157.jpg",
+    "description": "Join Wheely on new adventures filled with puzzles and challenges.",
+    "rating": 4.4,
+    "downloads": "7.5K",
+    "category": "kids"
+  },
+  {
+    "id": 158,
+    "name": "Wheely 4",
+    "image": "./icons/158.jpg",
+    "description": "Navigate through tricky levels with Wheely and solve clever puzzles.",
+    "rating": 4.0,
+    "downloads": "3.6K",
+    "category": "kids"
+  },
+  {
+    "id": 159,
+    "name": "Wheely 5",
+    "image": "./icons/159.jpg",
+    "description": "Assist Wheely in overcoming obstacles and solving challenges in this delightful game.",
+    "rating": 4.3,
+    "downloads": "14.0K",
+    "category": "kids"
+  },
+  {
+    "id": 160,
+    "name": "Wheely 6",
+    "image": "./icons/160.jpg",
+    "description": "Embark on a new journey with Wheely, filled with fun puzzles and adventures.",
+    "rating": 4.6,
+    "downloads": "8.1K",
+    "category": "kids"
+  },
+  {
+    "id": 181,
+    "name": "Word Slide",
+    "image": "./icons/181.jpg",
+    "description": "Slide letters to form words in this engaging and educational puzzle game.",
+    "rating": 4.6,
+    "downloads": "4.7K",
+    "category": "kids"
+  },
+  {
+    "id": 285,
+    "name": "fruits-slot-machine",
+    "image": "./icons/285.jpg",
+    "description": "Spin the slot machine with fruit symbols. Try your luck to get winning combinations of fruits and win big in this classic - style slot game.",
+    "rating": 4.9,
+    "downloads": "8.0K",
+    "category": "kids"
+  },
+  {
+    "id": 286,
+    "name": "kids-alphabet",
+    "image": "./icons/286.jpg",
+    "description": "Help kids learn the alphabet in a fun way. Match letters, play letter - related games, and make learning the ABCs an enjoyable experience.",
+    "rating": 4.2,
+    "downloads": "9.6K",
+    "category": "kids"
+  },
+  {
+    "id": 294,
+    "name": "kids-spelling",
+    "image": "./icons/294.jpg",
+    "description": "Teach kids spelling through games. Match words with their correct spellings, and have fun while improving spelling skills in a kid - friendly environment.",
+    "rating": 4.2,
+    "downloads": "9.6K",
+    "category": "kids"
+  },
+  {
+    "id": 300,
+    "name": "kids-coloring",
+    "image": "./icons/300.jpg",
+    "description": "Let kids unleash their creativity. Color in various pictures, choose different colors, and have a blast in this kid - friendly coloring game.",
+    "rating": 4.5,
+    "downloads": "6.2K",
+    "category": "kids"
+  },
+  {
+    "id": 154,
+    "name": "Traffic Control",
+    "image": "./icons/154.jpg",
+    "description": "Manage traffic flow and prevent accidents at busy intersections in this strategy game.",
+    "rating": 4.1,
+    "downloads": "3.1K",
+    "category": "racing"
+  },
+  {
+    "id": 155,
+    "name": "Turn Turn",
+    "image": "./icons/155.jpg",
+    "description": "Rotate pieces to match colors and complete puzzles in this engaging game.",
+    "rating": 4.5,
+    "downloads": "9.5K",
+    "category": "racing"
+  },
+  {
+    "id": 161,
+    "name": "Wheely 7",
+    "image": "./icons/161.jpg",
+    "description": "Guide Wheely through exciting levels and help him solve tricky puzzles.",
+    "rating": 4.6,
+    "downloads": "14.4K",
+    "category": "racing"
+  },
+  {
+    "id": 162,
+    "name": "Wheely 8",
+    "image": "./icons/162.jpg",
+    "description": "Join Wheely on another adventure filled with challenges and clever puzzles.",
+    "rating": 4.8,
+    "downloads": "8.1K",
+    "category": "racing"
+  },
+  {
+    "id": 176,
+    "name": "Endless Truck",
+    "image": "./icons/176.jpg",
+    "description": "Drive an endless truck through challenging terrains and avoid obstacles.",
+    "rating": 4.3,
+    "downloads": "9.9K",
+    "category": "racing"
+  },
+  {
+    "id": 177,
+    "name": "Fire Truck",
+    "image": "./icons/177.jpg",
+    "description": "Drive a fire truck to rescue people and put out fires in this exciting game.",
+    "rating": 4.9,
+    "downloads": "5.7K",
+    "category": "racing"
+  },
+  {
+    "id": 178,
+    "name": "Jelly Truck",
+    "image": "./icons/178.jpg",
+    "description": "Navigate a jelly truck through wobbly terrains and complete fun challenges.",
+    "rating": 4.2,
+    "downloads": "1.4K",
+    "category": "racing"
+  },
+  {
+    "id": 179,
+    "name": "Racing Monster Trucks",
+    "image": "./icons/179.jpg",
+    "description": "Race monster trucks through challenging tracks and perform stunts in this thrilling game.",
+    "rating": 4.1,
+    "downloads": "11.3K",
+    "category": "racing"
+  },
+  {
+    "id": 180,
+    "name": "Truck Trials",
+    "image": "./icons/180.jpg",
+    "description": "Test your driving skills through obstacle courses in this challenging truck game.",
+    "rating": 4.2,
+    "downloads": "7.3K",
+    "category": "racing"
+  },
+  {
+    "id": 241,
+    "name": "Bus_Driving",
+    "image": "./icons/241.jpg",
+    "description": "Drive a bus through various routes. Navigate traffic, pick up passengers, and complete driving missions.",
+    "rating": 4.4,
+    "downloads": "15.1K",
+    "category": "racing"
+  },
+  {
+    "id": 242,
+    "name": "Parking_Fury",
+    "image": "./icons/242.jpg",
+    "description": "Park cars in a challenging environment. Maneuver vehicles into tight parking spaces while avoiding collisions.",
+    "rating": 4.7,
+    "downloads": "12.6K",
+    "category": "racing"
+  },
+  {
+    "id": 243,
+    "name": "Bus_Parking_King",
+    "image": "./icons/243.jpg",
+    "description": "Become the king of bus parking. Park buses in different parking lots, dealing with tricky angles and limited space.",
+    "rating": 4.7,
+    "downloads": "1.2K",
+    "category": "racing"
+  },
+  {
+    "id": 244,
+    "name": "crazy_parking",
+    "image": "./icons/244.jpg",
+    "description": "Engage in crazy parking scenarios. Park cars in odd - shaped lots or under time pressure.",
+    "rating": 4.3,
+    "downloads": "2.1K",
+    "category": "racing"
+  },
+  {
+    "id": 245,
+    "name": "Move The Car",
+    "image": "./icons/245.jpg",
+    "description": "Move cars to their designated spots. Rearrange vehicles in a parking lot or garage to make space.",
+    "rating": 4.6,
+    "downloads": "13.7K",
+    "category": "racing"
+  },
+  {
+    "id": 246,
+    "name": "Parking_Ace_3d",
+    "image": "./icons/246.jpg",
+    "description": "Ace parking in a 3D environment. Park vehicles in detailed 3D parking lots with precision.",
+    "rating": 4.2,
+    "downloads": "2.5K",
+    "category": "racing"
+  },
+  {
+    "id": 195,
+    "name": "Good Sort Master War",
+    "image": "./icons/195.jpg",
+    "description": "Sort goods in a war - themed scenario. Perhaps organize supplies for an army or categorize items in a war - torn market.",
+    "rating": 4.7,
+    "downloads": "9.6K",
+    "category": "puzzle"
+  },
+  {
+    "id": 196,
+    "name": "Water Sort",
+    "image": "./icons/196.jpg",
+    "description": "Separate different - colored liquids in tubes. Pour the water - like substances carefully to sort them into the correct containers.",
+    "rating": 5.0,
+    "downloads": "13.9K",
+    "category": "puzzle"
+  },
+  {
+    "id": 197,
+    "name": "Ball Sort Master",
+    "image": "./icons/197.jpg",
+    "description": "Master the art of ball sorting. Move balls of various colors into their respective holes or containers in an increasingly difficult series of levels.",
+    "rating": 4.7,
+    "downloads": "15.9K",
+    "category": "puzzle"
+  },
+  {
+    "id": 198,
+    "name": "Cocktail Sort",
+    "image": "./icons/198.jpg",
+    "description": "Based on the sorting algorithm, arrange objects in a specific order. It might use a two - way sorting approach, similar to the cocktail shaker sort algorithm.",
+    "rating": 5.0,
+    "downloads": "8.3K",
+    "category": "puzzle"
+  },
+  {
+    "id": 199,
+    "name": "Liquids Sort",
+    "image": "./icons/199.jpg",
+    "description": "Sort different types of liquids. Use pouring and mixing mechanics to separate and organize the liquids according to the game's requirements.",
+    "rating": 4.3,
+    "downloads": "5.2K",
+    "category": "puzzle"
+  },
+  {
+    "id": 86,
+    "name": "Raft Wars",
+    "image": "./icons/86.jpg",
+    "description": "Fight off pirates and protect your treasure in this exciting water battle game.",
+    "rating": 4.5,
+    "downloads": "6.2K",
+    "category": "action"
+  },
+  {
+    "id": 117,
+    "name": "Stickman Fighter Epic Battles",
+    "image": "./icons/117.jpg",
+    "description": "Engage in epic stickman battles with various weapons and skills.",
+    "rating": 4.2,
+    "downloads": "8.9K",
+    "category": "action"
+  },
+  {
+    "id": 170,
+    "name": "Rabbit Samurai 2",
+    "image": "./icons/170.jpg",
+    "description": "Help the samurai rabbit defeat enemies and navigate through challenging levels.",
+    "rating": 4.4,
+    "downloads": "7.5K",
+    "category": "action"
+  },
+  {
+    "id": 213,
+    "name": "Merge Battle",
+    "image": "./icons/213.jpg",
+    "description": "Merge units to win battles. Combine weaker units to form stronger ones and defeat opponents in combat.",
+    "rating": 4.4,
+    "downloads": "15.8K",
+    "category": "action"
+  },
+  {
+    "id": 215,
+    "name": "Merge Gun Elite Shooting",
+    "image": "./icons/215.jpg",
+    "description": "Merge guns to enhance shooting power. Combine different guns to create more advanced and powerful weapons for shooting enemies.",
+    "rating": 4.0,
+    "downloads": "16.2K",
+    "category": "action"
+  },
+  {
+    "id": 2,
+    "name": "3 Pandas In Japan",
+    "image": "./icons/2.jpg",
+    "description": "Help three pandas escape by solving puzzles in Japan's beautiful landscapes. A fun and tricky adventure!",
+    "rating": 4.9,
+    "downloads": "5.3K",
+    "category": "kids"
+  },
+  {
+    "id": 16,
+    "name": "Space Bar Clicker",
+    "image": "./icons/16.jpg",
+    "description": "Click the spacebar as fast as possible to earn points and set high scores in this simple clicker game.",
+    "rating": 4.3,
+    "downloads": "12.8K",
+    "category": "kids"
+  },
+  {
+    "id": 20,
+    "name": "Tag",
+    "image": "./icons/20.jpg",
+    "description": "Play a fast-paced game of tag, running away from or chasing others to win. Simple and fun!",
+    "rating": 4.1,
+    "downloads": "2.3K",
+    "category": "kids"
+  },
+  {
+    "id": 34,
+    "name": "Monkey Mart",
+    "image": "./icons/34.jpg",
+    "description": "Manage your own monkey mart, sell goods, and upgrade your store in this cute management game.",
+    "rating": 4.6,
+    "downloads": "7.6K",
+    "category": "kids"
+  },
+  {
+    "id": 128,
+    "name": "Guess The Kitty",
+    "image": "./icons/128.jpg",
+    "description": "Guess the cat breeds in this fun and educational game.",
+    "rating": 4.6,
+    "downloads": "14.7K",
+    "category": "kids"
+  },
+  {
+    "id": 132,
+    "name": "Save The Doge",
+    "image": "./icons/132.jpg",
+    "description": "Protect Doge from obstacles and collect coins in this fun adventure.",
+    "rating": 5.0,
+    "downloads": "6.0K",
+    "category": "kids"
+  },
+  {
+    "id": 91,
+    "name": "Big Tower Tiny Square",
+    "image": "./icons/91.jpg",
+    "description": "Navigate through challenging levels to reach the top of the tower.",
+    "rating": 4.9,
+    "downloads": "15.9K",
+    "category": "adventure"
+  },
+  {
+    "id": 95,
+    "name": "Bod The Robber 2",
+    "image": "./icons/95.jpg",
+    "description": "Help Bod steal treasures while avoiding traps and guards in this stealth game.",
+    "rating": 4.2,
+    "downloads": "8.0K",
+    "category": "adventure"
+  },
+  {
+    "id": 96,
+    "name": "Bomb It 6",
+    "image": "./icons/96.jpg",
+    "description": "Engage in explosive battles against friends in this fun multiplayer game.",
+    "rating": 4.7,
+    "downloads": "11.1K",
+    "category": "adventure"
+  },
+  {
+    "id": 97,
+    "name": "Bomb It 7",
+    "image": "./icons/97.jpg",
+    "description": "Continue the bomb-throwing fun with new levels and challenges.",
+    "rating": 4.4,
+    "downloads": "9.7K",
+    "category": "adventure"
+  },
+  {
+    "id": 98,
+    "name": "Fireboy & Watergirl 2",
+    "image": "./icons/98.jpg",
+    "description": "Solve puzzles and navigate levels using both characters' unique abilities.",
+    "rating": 4.7,
+    "downloads": "3.4K",
+    "category": "adventure"
+  },
+  {
+    "id": 99,
+    "name": "Fireboy & Watergirl 3",
+    "image": "./icons/99.jpg",
+    "description": "Team up to solve puzzles in this cooperative adventure game.",
+    "rating": 4.7,
+    "downloads": "2.8K",
+    "category": "adventure"
+  },
+  {
+    "id": 100,
+    "name": "Fireboy & Watergirl 4",
+    "image": "./icons/100.jpg",
+    "description": "Cooperate with Fireboy and Watergirl to solve puzzles in this exciting adventure.",
+    "rating": 4.4,
+    "downloads": "15.6K",
+    "category": "adventure"
+  },
+  {
+    "id": 101,
+    "name": "Fireboy & Watergirl 5",
+    "image": "./icons/101.jpg",
+    "description": "Team up to navigate new challenges and overcome obstacles together.",
+    "rating": 4.4,
+    "downloads": "3.1K",
+    "category": "adventure"
+  },
+  {
+    "id": 102,
+    "name": "Fireboy & Watergirl 6",
+    "image": "./icons/102.jpg",
+    "description": "Explore new worlds and solve intricate puzzles with both characters.",
+    "rating": 4.2,
+    "downloads": "14.3K",
+    "category": "adventure"
+  },
+  {
+    "id": 103,
+    "name": "Fireboy & Watergirl",
+    "image": "./icons/103.jpg",
+    "description": "Guide Fireboy and Watergirl through challenging levels using their unique abilities.",
+    "rating": 4.4,
+    "downloads": "13.9K",
+    "category": "adventure"
+  },
+  {
+    "id": 13,
+    "name": "Papa Cherry Saga",
+    "image": "./icons/13.jpg",
+    "description": "Match colorful candies and complete sweet challenges in this fun, match-3 puzzle game.",
+    "rating": 4.2,
+    "downloads": "12.2K",
+    "category": "girls"
+  },
+  {
+    "id": 120,
+    "name": "1010 Color Match",
+    "image": "./icons/120.jpg",
+    "description": "Match colors and shapes in this addictive puzzle game.",
+    "rating": 4.0,
+    "downloads": "11.4K",
+    "category": "girls"
+  },
+  {
+    "id": 124,
+    "name": "Ball Sort Puzzle",
+    "image": "./icons/124.jpg",
+    "description": "Sort colored balls into tubes in this relaxing and satisfying puzzle game.",
+    "rating": 4.2,
+    "downloads": "13.3K",
+    "category": "girls"
+  },
+  {
+    "id": 127,
+    "name": "Fruita Crush",
+    "image": "./icons/127.jpg",
+    "description": "Match fruits to crush them in this colorful and fun puzzle game.",
+    "rating": 4.5,
+    "downloads": "9.7K",
+    "category": "girls"
+  },
+  {
+    "id": 236,
+    "name": "Garden-Bloom",
+    "image": "./icons/236.jpg",
+    "description": "Make a garden bloom. Plant flowers, take care of plants, and design a beautiful garden.",
+    "rating": 4.2,
+    "downloads": "3.8K",
+    "category": "girls"
+  },
+  {
+    "id": 264,
+    "name": "Pinao_Keys",
+    "image": "./icons/264.jpg",
+    "description": "Press piano keys to play music. Use the in - game piano keys to create beautiful tunes.",
+    "rating": 4.1,
+    "downloads": "9.3K",
+    "category": "girls"
+  },
+  {
+    "id": 274,
+    "name": "onet-paradise",
+    "image": "./icons/274.jpg",
+    "description": "In this paradise - themed onet game, match pairs of tiles to clear the board. Enjoy beautiful visuals and relaxing gameplay as you work through levels.",
+    "rating": 4.3,
+    "downloads": "9.1K",
+    "category": "girls"
+  },
+  {
+    "id": 277,
+    "name": "butterfly-shimai",
+    "image": "./icons/277.jpg",
+    "description": "Accompany a young girl in a world full of butterflies. Solve puzzles, follow the story, and enjoy the beautiful, serene environment filled with fluttering butterflies.",
+    "rating": 4.8,
+    "downloads": "13.4K",
+    "category": "girls"
+  }
+]
